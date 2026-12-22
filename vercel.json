@@ -1,0 +1,10 @@
+{
+  "rewrites": [
+    { "source": "/home", "destination": "/index.html" },
+    { "source": "/anime", "destination": "/index.html" },
+    { "source": "/movies", "destination": "/index.html" },
+    { "source": "/series", "destination": "/index.html" },
+    { "source": "/movie/:path*", "destination": "/index.html" },
+    { "source": "/tv/:path*", "destination": "/index.html" }
+  ]
+}
